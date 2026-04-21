@@ -1,0 +1,41 @@
+button:hover {
+    background-color: rgb(67, 224, 211);
+}
+
+input:focus {
+    color: black;
+    background-color: rgb(227, 146, 146);
+}
+
+a:visited {
+    color: red;
+}
+
+button:active {
+    background-color: rgb(255, 255, 255);
+}
+
+li:nth-child(2) {
+    color: red;
+}
+
+li:first-child {
+    color: green;
+}
+
+li:last-child {
+    color: blue;
+}
+
+div p:only-child {
+    color: orange;
+}
+
+input:checked {
+    color: red;
+    background-color: aquamarine;
+}
+
+input:disabled {
+    color: red;
+}
